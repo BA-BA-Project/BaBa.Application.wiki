@@ -93,11 +93,14 @@
 
 </details>
 
+---
+
 ## ✅ Jetpack 라이브러리
 
 <details> <summary> Lifecycle </summary>
 
 - **LifecycleScope를 활용하여 Lifecycle-aware한 코루틴 실행 가능**.
+- `viewModelScope.launch {}` → **ViewModel 내부에서 안전하게 비동기 작업 가능**.
 
 </details>
 
@@ -112,6 +115,7 @@
 
 - **Fragment 간 안전한 네비게이션을 제공**.
 - **SafeArgs 플러그인을 사용하여 타입 안전성을 보장**.
+- `navigation-fragment-ktx` 및 `navigation-ui-ktx`를 활용.
 
 </details>
 
@@ -122,10 +126,57 @@
 
 </details>
 
+<details> <summary> Fragment KTX </summary>
+
+- **Fragment 간 안전한 트랜잭션을 수행할 수 있도록 지원**.
+- `fragment-ktx`를 사용하여 간결한 코드로 FragmentManager 및 ViewModel 연동.
+
+</details>
+
+<details> <summary> Activity KTX </summary>
+
+- **Activity 내에서 ViewModel 및 Lifecycle Owner를 간편하게 연동 가능**.
+- `activity-ktx`를 활용하여 `by viewModels()`를 통한 ViewModel 주입 지원.
+
+</details>
+
+<details> <summary> Security Crypto </summary>
+
+- **안전한 로컬 데이터 암호화를 위해 사용**.
+- `security-crypto-ktx:1.1.0-alpha05`를 적용하여 **앱 내 저장 데이터를 보안 강화**.
+
+</details>
+
+<details> <summary> CameraX </summary>
+
+- **Jetpack에서 공식 지원하는 카메라 API**.
+- `camera-core`, `camera-camera2`, `camera-lifecycle`, `camera-view`, `camera-extensions` 활용.
+- **ML Kit 및 이미지 처리 기능과 연동 가능**.
+
+</details>
+
+<details> <summary> RecyclerView Selection </summary>
+
+- **RecyclerView 항목을 터치 또는 드래그하여 다중 선택 가능**.
+- **사용자 경험 향상을 위한 직관적인 UI 제공**.
+
+</details>
+
+<details> <summary> ExifInterface </summary>
+
+- **사진 및 미디어 파일의 메타데이터(위치 정보, 촬영 정보 등)를 읽을 수 있도록 지원**.
+- **이미지 회전 문제를 해결하는 데 유용**.
+
+</details>
+
+---
+
 ## ✅ 네트워크
 
 - **Retrofit** (`com.squareup.retrofit2:retrofit:2.9.0`)
 - **OkHttp** (`com.squareup.okhttp3:okhttp:4.10.0`)
+
+---
 
 ## ✅ JSON 직렬화
 
@@ -135,10 +186,14 @@
 
 </details>
 
+---
+
 ## ✅ 이미지 로딩
 
 - **Glide** (`com.github.bumptech.glide:glide:4.15.0`)
 - **CircleImageView** (`de.hdodenhof:circleimageview:3.1.0`)
+
+---
 
 ## ✅ 애니메이션
 
