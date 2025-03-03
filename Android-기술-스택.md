@@ -215,14 +215,6 @@
 
 ---
 
-# 🔍 테스트
-
-- **JUnit4 (`junit:junit:4.13.2`)**
-- **JUnit5 (`org.junit.jupiter:junit-jupiter`)**
-- **Espresso (`androidx.test.espresso:espresso-core:3.5.1`)**
-
----
-
 # 🎯 모듈 구성
 
 - 현재 단일 모듈(`app`) 구조를 사용 중.
